@@ -8,6 +8,8 @@ Click on the "Add" button and search for 'ItemManager'. Then click on it to add 
 
 ![AddComponent](https://github.com/P0mmeDeTerre/ItemManager/assets/63980206/66f9310d-c247-4f8c-bff9-230b4e70a74c)
 
+---
+
 ## Settings
 
 You can change few settings on the component,
@@ -27,6 +29,8 @@ Click on the ItemManager component in your actor Components window and look at t
 * Item Limit
     - Set the max number of item. If set to 0, this unctionality will be disabled
 
+---
+
 ## Events
 
 There are multiple events you can add in your actor, you can add them by going into the "Details" window of your ItemManager component and by clicking on the "+" button next to the event name.
@@ -34,14 +38,14 @@ There are multiple events you can add in your actor, you can add them by going i
 ![image](https://github.com/P0mmeDeTerre/ItemManager/assets/63980206/08264867-7694-4987-acab-ea71efff73e2)
 
 ### **On Switch Item**
-**Called when switching item has been done successfully.**
+Called when switching item has been done successfully.
 
 ### **Failed To Switch Item**
-     Called when the item manager failed to switch item. This event return error code.
+Called when the item manager failed to switch item. This event return error code.
 
-    1.Invalid Item.
-    2.Try to switch on the same item.
-    3.Item is switching
+1.Invalid Item.
+2.Try to switch on the same item.
+3.Item is switching
 
 ### **On Spawned Item**
 Called when item 'spawn' when switched (even if the actor is already loaded, this event will be called)
@@ -50,24 +54,26 @@ Called when item 'spawn' when switched (even if the actor is already loaded, thi
 Called when item 'despawn' when switched (only called if item can despawn)
 
 ### **On Item Collected**
-    Called when item is collected
+Called when item is collected
 
 ### **Cannot Collect Item**
-    Called when the item cannot be collected
+Called when the item cannot be collected
 
 ### **On Begin Overlap Pickable Item**
-    Called when ItemCollectable's TriggerBox is begin overlapping
+Called when ItemCollectable's TriggerBox is begin overlapping
 
 ### **On End Overlap Pickable Item**
-     Called when ItemCollectable's TriggerBox is end overlapping
+Called when ItemCollectable's TriggerBox is end overlapping
 
 ### **On Adding Item**
-     Called when adding an item. This event return error code
+Called when adding an item. This event return error code
 
-     0.No Error.
-     1.Invalid Item.
-     2.Item limit reached
-     3.Duplicates
+- 0.No Error.
+- 1.Invalid Item.
+- 2.Item limit reached
+- 3.Duplicates
+
+--- 
 
 ## Use component
 
