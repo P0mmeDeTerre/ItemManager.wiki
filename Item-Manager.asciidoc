@@ -1,0 +1,3 @@
+# Add the Item Manager component
+![image](https://github.com/P0mmeDeTerre/ItemManager/assets/63980206/c6c26b25-516f-445c-a2b1-0fceac47ed35)
+
