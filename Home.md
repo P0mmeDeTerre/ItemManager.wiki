@@ -18,12 +18,15 @@ Click on the ItemManager component in your actor Components window and look at t
 ### Loop Switching 
 
     If enabled, the items will indefinitely pass through all items.
+
 ### Add Empty Item By Default
 
     If enabled, an empty item will be add and the ItemManager will be able to switch on this item.
+
 ### Allows Duplicates
 
     If enabled, the ItemManager will allows to collect same item multiple times.
+
 #Item Limit
 
     Set the max number of item. If set to 0, this unctionality will be disabled
