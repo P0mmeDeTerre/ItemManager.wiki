@@ -63,7 +63,7 @@ There are multiple events you can add in your actor, you can add them by going i
 
 * On Adding Item
      - Called when adding an item.\n 0 : No error.\n 1 : Invalid item.\n 2 : Item limit reached.\n 3 : Duplicates. This event return error code
-     * 0. No Error.
+     * 0.No Error.
      * 1.Invalid Item.
-     * 2. Item limit reached
-     * 3. Duplicates
+     * 2.Item limit reached
+     * 3.Duplicates
