@@ -33,35 +33,35 @@ There are multiple events you can add in your actor, you can add them by going i
 
 ![image](https://github.com/P0mmeDeTerre/ItemManager/assets/63980206/08264867-7694-4987-acab-ea71efff73e2)
 
-### On Switch Item
+### **On Switch Item**
     Called when switching item has been done successfully.
 
-### Failed To Switch Item
+### **Failed To Switch Item**
      Called when the item manager failed to switch item. This event return error code.
 
     1.Invalid Item.
     2.Try to switch on the same item.
     3.Item is switching
 
-### On Spawned Item
+### **On Spawned Item**
     Called when item 'spawn' when switched (even if the actor is already loaded, this event will be called)
 
-### On Despawn Item
+### **On Despawn Item**
     Called when item 'despawn' when switched (only called if item can despawn)
 
-### On Item Collected
+### **On Item Collected**
     Called when item is collected
 
-### Cannot Collect Item
+### **Cannot Collect Item**
     Called when the item cannot be collected
 
-### On Begin Overlap Pickable Item
+### **On Begin Overlap Pickable Item**
     Called when ItemCollectable's TriggerBox is begin overlapping
 
-### On End Overlap Pickable Item
+### **On End Overlap Pickable Item**
      Called when ItemCollectable's TriggerBox is end overlapping
 
-### On Adding Item
+### **On Adding Item**
      Called when adding an item. This event return error code
 
      0.No Error.
