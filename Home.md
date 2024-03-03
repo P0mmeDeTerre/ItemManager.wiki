@@ -43,9 +43,9 @@ Called when switching item has been done successfully.
 ### **Failed To Switch Item**
 Called when the item manager failed to switch item. This event return error code.
 
-1.Invalid Item.
-2.Try to switch on the same item.
-3.Item is switching
+- 1.Invalid Item.
+- 2.Try to switch on the same item.
+- 3.Item is switching
 
 ### **On Spawned Item**
 Called when item 'spawn' when switched (even if the actor is already loaded, this event will be called)
