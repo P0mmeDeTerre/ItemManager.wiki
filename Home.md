@@ -88,13 +88,22 @@ There are multiple events you can add in your actor, you can add them by going i
 To use the `ItemManager` component, you need to use some blueprint nodes
 
 ### Add Item
-This node is used to add an item to the `ItemManager` component. Needs a `AItemParent` Class reference to call this node.
+* This node is used to add an item to the `ItemManager` component. Needs a `AItemParent` Class reference to call this node.
 
 ### Drop Item
-This node is used to drop the current item.
+* This node is used to drop the current item.
 
 ### Collect Item
-This node is used to collect the current overlapped `ItemCollectable`
+* This node is used to collect the current overlapped `ItemCollectable`
 
 ### Use Item
-This node is used to call to `ItemManager` to use the item. The `ItemManager` will call to your `AItemParent` subclasses the `OnItemUsed` function.
+* This node is used to call to `ItemManager` to use the item. The `ItemManager` will call to your `AItemParent` subclasses the `OnItemUsed` function.
+
+### Switch Index Item
+* Switch to the given index
+
+### Switch Next Item
+* Switch to the next 'usable' item (if item has `CanBeUsed` set to false, the function will be use the next one)
+
+### Switch Previous Item
+* Switch to the previous'usable' item (if item has `CanBeUsed` set to false, the function will be use the previous one)
