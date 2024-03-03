@@ -13,7 +13,7 @@ Click on the "Add" button and search for `ItemManager`. Then click on it to add 
 ## Settings
 
 You can change few settings on the component,
-Click on the 'ItemManager' component in your actor Components window and look at the "Item Manager" section in the "Details" window.
+Click on the `ItemManager` component in your actor Components window and look at the "Item Manager" section in the "Details" window.
 
 ![image](https://github.com/P0mmeDeTerre/ItemManager/assets/63980206/2586ed86-e39e-4a6e-9d2e-7e75c8bb247a)
 
@@ -21,10 +21,10 @@ Click on the 'ItemManager' component in your actor Components window and look at
 * If enabled, the items will indefinitely pass through all items.
 
 ### Add Empty Item By Default
-* If enabled, an empty item will be add and the 'ItemManager' will be able to switch on this item.
+* If enabled, an empty item will be add and the `ItemManager` will be able to switch on this item.
 
 ### Allows Duplicates
-* If enabled, the 'ItemManager' will allows to collect same item multiple times.
+* If enabled, the `ItemManager` will allows to collect same item multiple times.
 
 ### Item Limit
 * Set the max number of item. If set to 0, this unctionality will be disabled
@@ -33,7 +33,7 @@ Click on the 'ItemManager' component in your actor Components window and look at
 
 ## Events
 
-There are multiple events you can add in your actor, you can add them by going into the "Details" window of your 'ItemManager' component and by clicking on the "+" button next to the event name.
+There are multiple events you can add in your actor, you can add them by going into the "Details" window of your `ItemManager` component and by clicking on the "+" button next to the event name.
 
 ![image](https://github.com/P0mmeDeTerre/ItemManager/assets/63980206/08264867-7694-4987-acab-ea71efff73e2)
 
@@ -66,11 +66,11 @@ There are multiple events you can add in your actor, you can add them by going i
 
 
 ### On Begin Overlap Pickable Item
-* Called when 'ItemCollectable's' TriggerBox is begin overlapping
+* Called when `ItemCollectable's` TriggerBox is begin overlapping
 
 
 ### On End Overlap Pickable Item
-* Called when 'ItemCollectable's' TriggerBox is end overlapping
+* Called when `ItemCollectable's` TriggerBox is end overlapping
 
 
 ### On Adding Item
@@ -85,16 +85,16 @@ There are multiple events you can add in your actor, you can add them by going i
 
 ## Use component
 
-To use the 'ItemManager' component, you need to use some blueprint nodes
+To use the `ItemManager` component, you need to use some blueprint nodes
 
 ### Add Item
-This node is used to add an item to the 'ItemManager' component. Needs a 'AItemParent' Class reference to call this node.
+This node is used to add an item to the `ItemManager` component. Needs a `AItemParent` Class reference to call this node.
 
 ### Drop Item
 This node is used to drop the current item.
 
 ### Collect Item
-This node is used to collect the current overlapped 'ItemCollectable'
+This node is used to collect the current overlapped `ItemCollectable`
 
 ### Use Item
-This node is used to call to 'ItemManager' to use the item. The 'ItemManager' will call to your 'AItemParent' subclasses the 'OnItemUsed' function.
+This node is used to call to `ItemManager` to use the item. The `ItemManager` will call to your `AItemParent` subclasses the `OnItemUsed` function.
