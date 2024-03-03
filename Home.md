@@ -17,17 +17,17 @@ Click on the ItemManager component in your actor Components window and look at t
 
 ![image](https://github.com/P0mmeDeTerre/ItemManager/assets/63980206/2586ed86-e39e-4a6e-9d2e-7e75c8bb247a)
 
-* Loop Switching 
-    - If enabled, the items will indefinitely pass through all items.
+### Loop Switching 
+* If enabled, the items will indefinitely pass through all items.
 
-* Add Empty Item By Default
-    - If enabled, an empty item will be add and the ItemManager will be able to switch on this item.
+### Add Empty Item By Default
+* If enabled, an empty item will be add and the ItemManager will be able to switch on this item.
 
-* Allows Duplicates
-    - If enabled, the ItemManager will allows to collect same item multiple times.
+### Allows Duplicates
+* If enabled, the ItemManager will allows to collect same item multiple times.
 
-* Item Limit
-    - Set the max number of item. If set to 0, this unctionality will be disabled
+### Item Limit
+* Set the max number of item. If set to 0, this unctionality will be disabled
 
 ---
 
@@ -37,8 +37,8 @@ There are multiple events you can add in your actor, you can add them by going i
 
 ![image](https://github.com/P0mmeDeTerre/ItemManager/assets/63980206/08264867-7694-4987-acab-ea71efff73e2)
 
-### - On Switch Item
-Called when switching item has been done successfully.
+### On Switch Item
+* Called when switching item has been done successfully.
 
 
 ### Failed To Switch Item
