@@ -49,32 +49,32 @@ Called when switching item has been done successfully.
 - 3.Item is switching
 
 
-### **On Spawned Item**
-Called when item 'spawn' when switched (even if the actor is already loaded, this event will be called)
+### On Spawned Item
+* Called when item 'spawn' when switched (even if the actor is already loaded, this event will be called)
 
 
-### **On Despawn Item**
-Called when item 'despawn' when switched (only called if item can despawn)
+### On Despawn Item
+* Called when item 'despawn' when switched (only called if item can despawn)
 
 
-### **On Item Collected**
-Called when item is collected
+### On Item Collected
+* Called when item is collected
 
 
-### **Cannot Collect Item**
-Called when the item cannot be collected
+### Cannot Collect Item
+* Called when the item cannot be collected
 
 
-### **On Begin Overlap Pickable Item**
-Called when ItemCollectable's TriggerBox is begin overlapping
+### On Begin Overlap Pickable Item
+* Called when ItemCollectable's TriggerBox is begin overlapping
 
 
-### **On End Overlap Pickable Item**
-Called when ItemCollectable's TriggerBox is end overlapping
+### On End Overlap Pickable Item
+* Called when ItemCollectable's TriggerBox is end overlapping
 
 
-### **On Adding Item**
-Called when adding an item. This event return error code
+### On Adding Item
+* Called when adding an item. This event return error code
 
 - 0.No Error.
 - 1.Invalid Item.
