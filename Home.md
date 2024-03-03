@@ -52,7 +52,8 @@ Called when the item manager failed to switch item. This event return error code
 
 ### **On Spawned Item**
 Called when item 'spawn' when switched (even if the actor is already loaded, this event will be called)
-<br>
+
+___
 
 ### **On Despawn Item**
 Called when item 'despawn' when switched (only called if item can despawn)
