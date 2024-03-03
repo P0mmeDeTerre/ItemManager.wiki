@@ -15,8 +15,8 @@ Click on the ItemManager component in your actor Components window and look at t
 
 ![image](https://github.com/P0mmeDeTerre/ItemManager/assets/63980206/2586ed86-e39e-4a6e-9d2e-7e75c8bb247a)
 
-1 Loop Switching 
-    If enabled, the items will indefinitely pass through all items.
+### Loop Switching 
+    * If enabled, the items will indefinitely pass through all items.
 
 2 Add Empty Item By Default
     If enabled, an empty item will be add and the ItemManager will be able to switch on this item.
