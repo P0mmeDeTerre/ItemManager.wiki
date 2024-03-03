@@ -33,10 +33,10 @@ There are multiple events you can add in your actor, you can add them by going i
 
 ![image](https://github.com/P0mmeDeTerre/ItemManager/assets/63980206/08264867-7694-4987-acab-ea71efff73e2)
 
-### On Switch Item
-    Called when switching item has been done successfully.
+* On Switch Item
+    - Called when switching item has been done successfully.
 
-### Failed To Switch Item
-    Called when the item manager failed to switch item. When the item is invalid or trying to switch on the same item\n1 Invalid Item.\n2 Try to switch on the same item.\n3 Item is switching
+* Failed To Switch Item
+    - Called when the item manager failed to switch item. When the item is invalid or trying to switch on the same item\n1 Invalid Item.\n2 Try to switch on the same item.\n3 Item is switching
 
 
