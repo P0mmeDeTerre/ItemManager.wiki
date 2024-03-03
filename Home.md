@@ -89,3 +89,4 @@ To use the ItemManager component, you need to use some blueprint nodes
 
 ### **Add Item**
 This node is used to add an item to the ItemManager component. 
+Needs a 'AItemParent' Class reference to call this node.
