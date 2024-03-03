@@ -62,9 +62,16 @@ There are multiple events you can add in your actor, you can add them by going i
      Called when ItemCollectable's TriggerBox is end overlapping
 
 ### On Adding Item
-     Called when adding an item.\n 0 : No error.\n 1 : Invalid item.\n 2 : Item limit reached.\n 3 : Duplicates. This event return error code
+     Called when adding an item. This event return error code
 
      0.No Error.
      1.Invalid Item.
      2.Item limit reached
      3.Duplicates
+
+## Use component
+
+To use the ItemManager component, you need to use some blueprint nodes
+
+### **Add Item**
+This node is used to add an item to the ItemManager component. 
