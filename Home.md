@@ -27,6 +27,6 @@ Click on the ItemManager component in your actor Components window and look at t
 
     If enabled, the ItemManager will allows to collect same item multiple times.
 
-#Item Limit
+###Item Limit
 
     Set the max number of item. If set to 0, this unctionality will be disabled
