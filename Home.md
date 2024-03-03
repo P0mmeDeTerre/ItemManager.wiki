@@ -44,19 +44,10 @@ There are multiple events you can add in your actor, you can add them by going i
     3.Item is switching
 
 ### **On Spawned Item**
-    Called when item 'spawn' when switched (even if the actor is already loaded, this event will be called)
-
-### **GetstringLength**
-
-**Return Type:** `int`
-
-**Parameters:**
-- `FString string`
-
-**Description:**
+Called when item 'spawn' when switched (even if the actor is already loaded, this event will be called)
 
 ### **On Despawn Item**
-    Called when item 'despawn' when switched (only called if item can despawn)
+Called when item 'despawn' when switched (only called if item can despawn)
 
 ### **On Item Collected**
     Called when item is collected
