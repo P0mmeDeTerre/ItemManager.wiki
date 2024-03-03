@@ -39,7 +39,7 @@ There are multiple events you can add in your actor, you can add them by going i
 * Failed To Switch Item
     Called when the item manager failed to switch item. When the item is invalid or trying to switch on the same item
     Return errors
-    * Invalid Item.
+    ### Invalid Item.
     * Try to switch on the same item.
     * Item is switching
 
