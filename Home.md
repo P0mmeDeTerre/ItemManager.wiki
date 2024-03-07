@@ -166,7 +166,7 @@ the `ItemCollectable` must be placed in the world.
 - HeightSpeed: speed of the height animation
 - RotationSpeed : speed of the mesh rotation
 
-- EnableCollisions : Will enable collisions <code style="color : red">REQUIRE A PHYSICS ASSET IN YOUR SKELETAL MESH</code>
+- EnableCollisions : Will enable collisions <span style="color:red;">REQUIRE A PHYSICS ASSET IN YOUR SKELETAL MESH</span> <code style="color : red"></code>
 
 ![CollectablesDetails](https://github.com/P0mmeDeTerre/ItemManager/assets/63980206/29c08475-cbb0-4a15-996c-9c08d7ad567e)
 
