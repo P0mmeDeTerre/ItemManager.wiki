@@ -151,3 +151,22 @@ To setup your item, click on the actor class on the components window
 # Item Collectable
 the `ItemCollectable` must be placed in the world.
 
+- ItemToBeCollected : `ItemParent` subclass
+- TriggerItemSize : the size of the trigger box
+- ItemDisplayType : The type of how the item will be displayed (None, Grounded, Animated, Physics)
+
+### Item Ground Properties
+- ItemGroundType : Keep Ground Rotation or Keep Mesh Rotation
+- ItemMaxHeight : Max height of the line trace
+- ItemAjustedRotation : you can adjuste the rotation of the mesh
+- InvertGroundRotation : add 180° to the mesh rotation
+
+### Item Animated Properties
+- Height : max height of the mesh
+- HeightSpeed: speed of the height animation
+- RotationSpeed : speed of the mesh rotation
+
+- EnableCollisions : Will enable collisions <code style="color : red">REQUIRE A PHYSICS ASSET IN YOUR SKELETAL MESH</code>
+
+![CollectablesDetails](https://github.com/P0mmeDeTerre/ItemManager/assets/63980206/29c08475-cbb0-4a15-996c-9c08d7ad567e)
+
