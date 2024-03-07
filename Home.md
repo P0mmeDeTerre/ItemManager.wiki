@@ -142,3 +142,12 @@ To setup your item, click on the actor class on the components window
 - CanBeCollected : if true, the item will be able to be collected
 - CanBeSwtiched : if true, the `ItemManager` will be able to switch on this item
 - EquipWhenCollected : if true, the item will be automatically switch on this item.
+
+## Events
+
+- OnItemUsed - called when the `UseItem` from `ItemManager` is called and can use the item
+- CannotUseItem - called when the `UseItem` from `ItemManager` is called and cannot use the item for any reason
+
+# Item Collectable
+the `ItemCollectable` must be placed in the world.
+
