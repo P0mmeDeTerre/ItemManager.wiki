@@ -136,3 +136,9 @@ To setup your item, click on the actor class on the components window
 - SpawnRelativeTransform : you can adjust the `SkeletalMeshComponent` transform here (this will only be applied when the item is equipped)
 - TimeBeforeDespawn : when `SwitchItem` is called, item will despawn after this given time.
 - TimeBeforeSpawn : when `SwitchItem` is called, item will spawn after this given time + TimeBeforeDespawn
+- IsDropable : if true, the item will be able to be dropped
+
+- CanBeUsed : if true, the item will be able to be used
+- CanBeCollected : if true, the item will be able to be collected
+- CanBeSwtiched : if true, the `ItemManager` will be able to switch on this item
+- EquipWhenCollected : if true, the item will be automatically switch on this item.
