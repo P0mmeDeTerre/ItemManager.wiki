@@ -166,7 +166,10 @@ the `ItemCollectable` must be placed in the world.
 - HeightSpeed: speed of the height animation
 - RotationSpeed : speed of the mesh rotation
 
-- EnableCollisions : Will enable collisions <span style="color:red;">REQUIRE A PHYSICS ASSET IN YOUR SKELETAL MESH</span> <code style="color : red"></code>
+- EnableCollisions : Will enable collisions **REQUIRE A PHYSICS ASSET IN YOUR SKELETAL MESH**
+- EnableTransparency : Actor will be able to see item through walls **REQUIRE A POST PROCESS** (you can use the `ItemManagerPostProcess`)
+- EnableOutline : Actor will be able to see an outline when overlapping the trigger box.
+- OutlineMaterial : Outline material used when overlapping the trigger box.
 
 ![CollectablesDetails](https://github.com/P0mmeDeTerre/ItemManager/assets/63980206/29c08475-cbb0-4a15-996c-9c08d7ad567e)
 
