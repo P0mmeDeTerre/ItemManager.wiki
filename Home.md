@@ -107,3 +107,11 @@ To use the `ItemManager` component, you need to use some blueprint nodes
 
 ### Switch Previous Item
 * Switch to the previous'usable' item (if item has `CanBeUsed` set to false, the function will be use the previous one)
+
+
+# Item Class
+All of your items must be an `ItemParent` class.
+
+## Create class
+To create an `ItemParent` subclass, do a right click on the content browser, go in blueprint class, unroll the `ALL CLASSES` list and search for `ItemParent`
+![image](https://github.com/P0mmeDeTerre/ItemManager/assets/63980206/8d726604-b1f5-4895-b4be-6725f38d56e2)
