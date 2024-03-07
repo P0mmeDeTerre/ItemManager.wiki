@@ -134,4 +134,5 @@ To setup your item, click on the actor class on the components window
 - ItemAttachSocket : your skeletal mesh socket (the item will be attach to this socket)
 - ItemDetachSocket : your skeletal mesh socket (if the item will not despawn when switched, the item will be attach to this socket)
 - SpawnRelativeTransform : you can adjust the `SkeletalMeshComponent` transform here (this will only be applied when the item is equipped)
-
+- TimeBeforeDespawn : when `SwitchItem` is called, item will despawn after this given time.
+- TimeBeforeSpawn : when `SwitchItem` is called, item will spawn after this given time + TimeBeforeDespawn
