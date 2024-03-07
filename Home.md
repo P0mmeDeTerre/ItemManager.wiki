@@ -130,4 +130,8 @@ To setup your item, click on the actor class on the components window
 
 ![image](https://github.com/P0mmeDeTerre/ItemManager/assets/63980206/03c5d9e5-8586-4e1c-9e7d-7a7d000c08cc)
 
+- FriendlyName : your item in-game name
+- ItemAttachSocket : your skeletal mesh socket (the item will be attach to this socket)
+- ItemDetachSocket : your skeletal mesh socket (if the item will not despawn when switched, the item will be attach to this socket)
+- SpawnRelativeTransform : you can adjust the `SkeletalMeshComponent` transform here (this will only be applied when the item is equipped)
 
